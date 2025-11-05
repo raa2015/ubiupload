@@ -1,0 +1,54 @@
+# UbiUpLoad - Git Ignore File
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+*.cfg.bak
+
+# Archivos de IPs descubiertas
+discovered_ips_*.txt
+ips.txt
+
+# Backups temporales de known_hosts
+.known_hosts_backup_*
+
+# Archivos de configuración sensibles
+*.cfg
+!example.cfg
+!sample.cfg
+
+# Credenciales (nunca commitear)
+credentials.txt
+passwords.txt
+secrets.txt
+
+# Archivos temporales
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Reportes
+report_*.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Ejecutables compilados (si se crean)
+*.o
+*.out
+
+# Archivos de prueba
+test_*.cfg
+prueba_*.cfg
